@@ -1442,6 +1442,7 @@ document.querySelectorAll(".mobile-menu a").forEach(link => {
 // Smooth scroll for desktop menu anchors
 document.querySelectorAll('.desktop-menu a').forEach(link => {
     link.addEventListener('click', function(e) {
+        if (!this.getAttribute('href').startsWith('#')) return; // let normal page links work
         e.preventDefault(); // Prevent default jump
         const targetId = this.getAttribute('href').split('#')[1];
         const targetElement = document.getElementById(targetId);
