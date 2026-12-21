@@ -45,3 +45,11 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offse
 .foot small{color:#b9bec4}
 @media(max-width:780px){.doc{grid-template-columns:1fr}.toc{position:static}.article{padding:24px 20px}.top nav{margin-left:0}.hero{padding:34px 0 48px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+.grid.two{grid-template-columns:repeat(2,1fr)}
+.card.has-img{padding:0;overflow:hidden}
+.card .shot{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#e9ebee}
+.card .body{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0!important;margin:0 0 20px!important}
+.chips li{background:#eef0f2;color:var(--ink);font-size:.82rem;padding:3px 10px;border-radius:999px;margin:0!important}
+@media(max-width:720px){.grid.two{grid-template-columns:1fr}}
