@@ -15,7 +15,7 @@
 </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Roshan Ali, Professional Logo Design and Packaging Services</title>
-    <meta name="description" content=" Roshan Ali offers expert logo design, packaging, and branding services to help businesses stand out with creative, custom graphic design solutions.">
+    <meta name="description" content=" Roshan Ali offers expert logo design, packaging, branding and web design services to help businesses stand out with creative, custom design solutions.">
     <meta name="keywords" content=" graphic design portfolio, graphic design is my passion, logo design, packaging design, branding services, Roshan Ali, custom logos, brand identity, creative design, professional graphic designer, design portfolio, visual branding, freelance graphic designer, product packaging, brand logo design">
      <link rel="canonical" href="https://www.roshanali.com/" />
       <meta name="robots" content="index,follow">
@@ -30,7 +30,7 @@
 <meta property="og:url" content="https://www.roshanali.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Roshan Ali, Professional Logo Design and Packaging Services">
-<meta property="og:description" content=" Roshan Ali offers expert logo design, packaging, and branding services to help businesses stand out with creative, custom graphic design solutions.">
+<meta property="og:description" content=" Roshan Ali offers expert logo design, packaging, branding and web design services to help businesses stand out with creative, custom design solutions.">
 <meta property="og:image" content="">
 
 <!-- Twitter Meta Tags -->
@@ -38,7 +38,7 @@
 <meta property="twitter:domain" content="roshanali.com">
 <meta property="twitter:url" content="https://www.roshanali.com/">
 <meta name="twitter:title" content="Roshan Ali, Professional Logo Design and Packaging Services">
-<meta name="twitter:description" content=" Roshan Ali offers expert logo design, packaging, and branding services to help businesses stand out with creative, custom graphic design solutions.">
+<meta name="twitter:description" content=" Roshan Ali offers expert logo design, packaging, branding and web design services to help businesses stand out with creative, custom design solutions.">
 <meta name="twitter:image" content="">
 
 <!-- Meta Tags Generated via https://www.opengraph.xyz -->
@@ -629,6 +629,20 @@
 .home-more a{display:inline-block;border:2px solid #ffcc00;color:#ffcc00;font-weight:700;text-decoration:none;padding:10px 24px;border-radius:7px;transition:background .2s,color .2s}
 .home-more a:hover{background:#ffcc00;color:#2c3035}
 .home-btn:focus-visible,.home-more a:focus-visible,.home-card h3 a:focus-visible{outline:3px solid #ffcc00;outline-offset:3px}
+
+/* Home: About */
+.about-panel{max-width:820px;margin:0 auto;background:rgba(28,27,23,.86);border-radius:12px;padding:40px 36px;text-align:left}
+.about-panel h2{text-align:center;margin:0 0 18px;color:#fff}
+.about-panel p{color:#e7e9ec;line-height:1.7;margin:0 0 14px}
+.about-panel .about-lead{font-size:1.15rem;color:#fff}
+.about-panel .about-sub{color:#ffcc00;margin:26px 0 14px;font-size:1.1rem}
+.about-services{list-style:none;margin:0 0 24px;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.about-services li{flex:1 1 220px;background:rgba(255,255,255,.08);border-left:4px solid #ffcc00;border-radius:6px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.about-services strong{color:#fff}
+.about-services span{color:#cfd3d8;font-size:.95rem;line-height:1.5}
+.about-panel .about-cta{text-align:center;color:#fff;font-weight:700;margin:6px 0 14px}
+.about-btn{display:block;max-width:260px;margin:0 auto}
+@media(max-width:600px){.about-panel{padding:28px 18px}}
 </style>
 </head>
 <body>
@@ -703,8 +717,21 @@
     </section>
     
     <section id="about">
-        <h2>About Me</h2>
-        <p>Hey! As a creative thinker who enjoys transforming concepts into visually striking designs, my name is Roshan Ali. Whether it's social media graphics, logos, or full branding, I offer original ideas and eye-catching imagery that elevate your company. Let's work together to build something incredible!</p>
+        <div class="about-panel">
+            <h2>About Me</h2>
+            <p class="about-lead">Hi, I’m Roshan Ali, a graphic and web designer. I help businesses and startups look professional and get noticed, from the first logo to the finished website.</p>
+            <p>I turn ideas into clear, eye-catching visuals. Every project starts with understanding your business and your customers, so the design not only looks good but does its job.</p>
+            <h3 class="about-sub">What I can design for you</h3>
+            <ul class="about-services">
+                <li><strong>Logo design</strong><span>Simple, memorable logos that suit your brand.</span></li>
+                <li><strong>Branding</strong><span>Colors, fonts and a consistent look across everything you publish.</span></li>
+                <li><strong>Packaging design</strong><span>Product packaging that stands out on the shelf.</span></li>
+                <li><strong>Social media graphics</strong><span>Posts and visuals that keep your pages looking professional.</span></li>
+                <li><strong>Web design</strong><span>Clean, fast websites that work well on phones and computers.</span></li>
+            </ul>
+            <p class="about-cta">Have a project in mind? Let’s build something great together.</p>
+            <a class="home-btn about-btn" href="#contact">Start a project</a>
+        </div>
     </section>
     
     <section id="portfolio">
