@@ -1,11 +1,17 @@
-# RoshanAli.Services
+# Roshan Ali
 
-> Roshan Ali offers expert logo design, packaging, and branding services to help businesses stand out with creative, custom graphic design solutions.
+> Roshan Ali is a graphic and web designer offering logo design, branding, packaging design, social media graphics and web design for businesses and startups. The site also has free browser tools for images and print sizes, and articles on design and branding.
 
 ## Main pages
 
-- [Home](https://roshanali.com/): Start here
+- [Home](https://www.roshanali.com/): Services, portfolio and contact
+- [Free web tools](https://www.roshanali.com/tools/): Image compressor, image optimizer, image resizer and print calculators
+- [Blog](https://www.roshanali.com/blog/): Articles on graphic design, branding, packaging and AI
+- [Logo Design Trends 2027](https://www.roshanali.com/blog/logo-design-trends-2027/)
+- [Deals](https://www.roshanali.com/deals/): Recommended hosting and ad network (affiliate links)
 
 ## Optional
 
-- [XML Sitemap](https://www.roshanali.com/sitemap.xml)
+- [Privacy policy](https://www.roshanali.com/privacy-policy/)
+- [Affiliate disclosure](https://www.roshanali.com/affiliate-disclosure/)
+- [XML sitemap](https://www.roshanali.com/sitemap.xml)
